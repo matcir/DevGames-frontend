@@ -1,0 +1,141 @@
+html,
+body {
+  background-color: #0f172a !important;
+  color: #e5e7eb !important;
+  min-height: 100vh;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #020617, #0f172a) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar-brand,
+.nav-link {
+  color: #e5e7eb !important;
+}
+
+.nav-link:hover {
+  color: #3b82f6 !important;
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #3b82f6;
+  transition: width 0.2s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.hero {
+  height: 440px;
+  background-image: url("/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(2, 6, 23, 0.3);
+}
+
+.hero-text {
+  position: relative;
+  color: #fff;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  padding-top: 100px;
+}
+
+.card {
+  background-color: #020617 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #e5e7eb !important;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+.badge {
+  font-weight: 500;
+  padding: 0.4em 0.6em;
+  color: #fff !important;
+}
+
+.badge.bg-primary {
+  background-color: #7e3af2 !important;
+  color: #fff !important;
+}
+
+.badge.bg-secondary {
+  background-color: #475569 !important;
+  color: #fff !important;
+}
+
+.btn-primary {
+  background-color: #3b82f6 !important;
+  border: none !important;
+}
+
+.btn-primary:hover {
+  background-color: #2563eb !important;
+}
+
+.btn-outline-danger {
+  border-color: #ef4444 !important;
+  color: #ef4444 !important;
+}
+
+.btn-outline-danger:hover {
+  background-color: #ef4444 !important;
+  color: white !important;
+}
+
+input,
+select,
+textarea {
+  background-color: #0f172a !important;
+  color: #e5e7eb !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(229, 231, 235, 0.6) !important;
+}
+
+a {
+  color: #3b82f6;
+}
+
+a:hover {
+  color: #60a5fa;
+}
